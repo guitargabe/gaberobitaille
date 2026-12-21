@@ -1,12 +1,12 @@
 export default {
-  title: "Steal This Repo",
+  title: "A Blog by Gabe",
   tagline: "An IndieWeb-ready Eleventy starter with micropub support",
   url: process.env.URL || "http://localhost:8080",
   domain: process.env.DOMAIN || "localhost:8080",
   
   author: {
-    name: process.env.AUTHOR_NAME || "Your Name",
-    email: process.env.AUTHOR_EMAIL || "you@example.com",
+    name: process.env.AUTHOR_NAME || "Gabe Robitaille",
+    email: process.env.AUTHOR_EMAIL || "me@gaberobitaille.com",
     url: process.env.URL || "http://localhost:8080",
     photo: "/steal-this-repo.png",
     bio: "Building with the IndieWeb",
@@ -23,7 +23,7 @@ export default {
     twitter: process.env.TWITTER_USERNAME || "",
     github: process.env.GITHUB_USERNAME || "",
     instagram: process.env.INSTAGRAM_USERNAME || "",
-    mastodon: process.env.MASTODON_URL || "",
+    mastodon: process.env.MASTODON_URL || "@guitargabe@musicians.today",
     bluesky: process.env.BLUESKY_HANDLE || "",
     facebook: process.env.FACEBOOK_URL || "",
     linkedin: process.env.LINKEDIN_URL || "",
